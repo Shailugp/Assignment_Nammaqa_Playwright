@@ -16,7 +16,7 @@ export default defineConfig({
   
   use: {
     browserName: 'chromium',
-    headless: false,
+    headless: true,
     screenshot: 'on',
     VIDEO: 'on',
     trace: 'on'   //detailed report to debug
