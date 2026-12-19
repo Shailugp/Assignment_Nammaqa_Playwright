@@ -3,7 +3,7 @@ on:
   push:
     branches: [ Branch2 ]
   pull_request:
-    branches: [ Nammaqamain ]
+    branches: [ Branch2 ]
 jobs:
   test:
     timeout-minutes: 60
