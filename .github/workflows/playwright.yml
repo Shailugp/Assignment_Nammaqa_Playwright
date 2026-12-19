@@ -1,9 +1,10 @@
 name: Playwright Tests
 on:
   push:
-    branches: [ Nammaqamain ]
+    branches: [ branch2 ]
   pull_request:
-    branches: [ Nammaqamain ]
+    branches: [ branch2 ]
+    workflow_dispatch : on
 jobs:
   test:
     timeout-minutes: 60
