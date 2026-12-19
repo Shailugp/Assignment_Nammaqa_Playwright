@@ -12,7 +12,8 @@ export default defineConfig({
   expect: {
     timeout: 80*1000,
   },
- reporter: 'html',
+ reporter: [['html'],['line'],['allure-playwright']],
+  
   use: {
     browserName: 'chromium',
     headless: false,
