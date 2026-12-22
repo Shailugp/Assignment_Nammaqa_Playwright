@@ -11,3 +11,22 @@ console.log("suggestions count is:"  +count);
 
 
        });
+
+//
+test.only("handling basic authentication http credentials", async ({browser}) =>  {
+
+       const context = await browser.newContext({
+              httpCredentials: {
+                     username: "admin",
+                     password: "admin"
+              }
+       });
+
+       const page = await context.newPage();
+       await page.goto("https://the-internet.herokuapp.com/basic_auth");
+       await page.waitForTimeout(3000);
+
+
+
+
+});

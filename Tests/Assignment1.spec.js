@@ -1,4 +1,5 @@
 import{test, expect} from '@playwright/test';
+import 'dotenv/config';
 
 test("E2E flow of Sauce labs", async ({page}) => 
 {
