@@ -7,7 +7,7 @@ import { on } from 'node:cluster';
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
-   testDir: './test',
+   testDir: './Tests',
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
