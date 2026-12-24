@@ -1,0 +1,702 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Assignment2.spec.js >> handling window scroll
+- Location: tests\Assignment2.spec.js:41:6
+
+# Error details
+
+```
+Error: page.evaluate: ReferenceError: windows is not defined
+    at eval (eval at evaluate (:377:30), <anonymous>:1:15)
+    at UtilityScript.evaluate (<anonymous>:379:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:47)
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: ""
+        - img "Paytm Logo" [ref=e6]
+      - list [ref=e8]:
+        - listitem [ref=e9]: Recharge & Bills
+        - listitem [ref=e11]: Ticket Booking
+        - listitem [ref=e13]: Payments & Services
+        - listitem [ref=e15]: Paytm for Business
+        - listitem [ref=e17]: Company
+      - generic [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]:
+          - img "Download App" [ref=e21]
+          - text: Download App
+        - generic [ref=e23] [cursor=pointer]:
+          - img "user" [ref=e24]
+          - generic "Sign In" [ref=e25]
+  - generic [ref=e26]:
+    - generic [ref=e30]:
+      - generic [ref=e32]:
+        - navigation [ref=e33]:
+          - link "Flights Flights" [ref=e34] [cursor=pointer]:
+            - /url: https://tickets.paytm.com/flights/
+            - generic [ref=e35]:
+              - img "Flights" [ref=e36]
+              - generic [ref=e37]: Flights
+          - link "Bus Bus" [ref=e38] [cursor=pointer]:
+            - /url: https://tickets.paytm.com/bus/
+            - generic [ref=e39]:
+              - img "Bus" [ref=e40]
+              - generic [ref=e41]: Bus
+          - link "Trains Trains" [ref=e42] [cursor=pointer]:
+            - /url: https://tickets.paytm.com/trains/
+            - generic [ref=e43]:
+              - img "Trains" [ref=e44]
+              - generic [ref=e45]: Trains
+        - img "travelLogo" [ref=e47]
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e51]:
+            - radio "One Way" [checked] [ref=e52]
+            - text: One Way
+          - generic [ref=e54]:
+            - radio "Round Trip" [ref=e55]
+            - text: Round Trip
+        - generic [ref=e56] [cursor=pointer]:
+          - generic [ref=e57]:
+            - generic [ref=e58]:
+              - generic [ref=e59]: From
+              - generic [ref=e60]:
+                - generic [ref=e61]: Delhi
+                - generic [ref=e62]: (DEL)
+            - img "arrow" [ref=e63]
+            - generic [ref=e64]:
+              - generic [ref=e65]: To
+              - generic [ref=e66]:
+                - generic [ref=e67]: Mumbai
+                - generic [ref=e68]: (BOM)
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - generic [ref=e71]: Depart
+              - generic [ref=e72]: Sat, 26 Dec 26
+            - generic [ref=e73]:
+              - generic [ref=e74]: Return
+              - generic [ref=e75]: Add Return
+          - generic [ref=e78]:
+            - text: Passenger & Class
+            - generic [ref=e79]: 1 Traveller, Economy
+          - button "Search Flights" [ref=e83]
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - generic [ref=e87]: Special Fares (optional)
+            - generic [ref=e88]:
+              - img "rupeeSymbolGreeenBg" [ref=e89]
+              - generic [ref=e90]: Extra Savings
+          - button "Student Extra Baggage" [ref=e91] [cursor=pointer]:
+            - generic [ref=e92]: Student
+            - generic [ref=e93]: Extra Baggage
+          - button "Armed Forces Up to ₹600 off" [ref=e94] [cursor=pointer]:
+            - generic [ref=e95]: Armed Forces
+            - generic [ref=e96]: Up to ₹600 off
+          - button "Senior Citizen Up to ₹600 off" [ref=e97] [cursor=pointer]:
+            - generic [ref=e98]: Senior Citizen
+            - generic [ref=e99]: Up to ₹600 off
+    - generic [ref=e104]:
+      - generic [ref=e105]: Recharges & Bill Payments
+      - generic [ref=e106]:
+        - link "Mobile Recharge/Bill Mobile Recharge/Bill" [ref=e107] [cursor=pointer]:
+          - /url: recharge
+          - img "Mobile Recharge/Bill" [ref=e108]
+          - generic [ref=e109]: Mobile Recharge/Bill
+        - link "Electricity Bill Electricity Bill" [ref=e110] [cursor=pointer]:
+          - /url: electricity-bill-payment
+          - img "Electricity Bill" [ref=e111]
+          - generic [ref=e112]: Electricity Bill
+        - link "FASTag Recharge FASTag Recharge" [ref=e113] [cursor=pointer]:
+          - /url: fastag-recharge
+          - img "FASTag Recharge" [ref=e114]
+          - generic [ref=e115]: FASTag Recharge
+        - link "DTH Recharge DTH Recharge" [ref=e116] [cursor=pointer]:
+          - /url: dth-recharge
+          - img "DTH Recharge" [ref=e117]
+          - generic [ref=e118]: DTH Recharge
+        - link "Insurance Premium Insurance Premium" [ref=e119] [cursor=pointer]:
+          - /url: insurance-premium-payment
+          - img "Insurance Premium" [ref=e120]
+          - generic [ref=e121]: Insurance Premium
+        - generic [ref=e122] [cursor=pointer]:
+          - img "View All Products" [ref=e123]
+          - generic [ref=e124]: View All Products
+    - generic [ref=e128]:
+      - img "BB/LL" [ref=e129] [cursor=pointer]
+      - img "Loan EMI" [ref=e130] [cursor=pointer]
+    - list [ref=e134]
+    - generic [ref=e137]:
+      - generic [ref=e138]:
+        - img "brandLogo" [ref=e139]
+        - generic [ref=e140]: Pay anyone directly from your bank account
+        - generic [ref=e141]: Pay anyone, everywhere. Make contactless & secure payments in-stores or online using Paytm UPI or Directly from your Bank Account. Plus, send & receive money from anyone.
+        - generic [ref=e142]:
+          - link [ref=e143] [cursor=pointer]:
+            - /url: https://itunes.apple.com/in/app/mobile-recharge-bill-payments/id473941634?mt=8
+            - img "App Store" [ref=e144]
+          - link [ref=e145] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=net.one97.paytm
+            - img "Google Play" [ref=e146]
+      - img "brand" [ref=e148]
+    - link "paytmLogo 24x7 Trusted customer support to assist and help you in every step of your journey Learn More ->" [ref=e151] [cursor=pointer]:
+      - /url: care/customer-care
+      - img "paytmLogo" [ref=e152]
+      - generic [ref=e153]:
+        - text: 24x7 Trusted customer support to assist and help you
+        - generic [ref=e154]: in every step of your journey
+      - generic [ref=e155]: Learn More ->
+    - generic [ref=e158]:
+      - generic [ref=e159]:
+        - generic [ref=e160]:
+          - img "logo" [ref=e161]
+          - generic [ref=e162]:
+            - text: One destination for
+            - generic [ref=e163]: Credit Cards
+          - generic [ref=e164]: Paytm HDFC, SBI Card & Axis Bank Credit Card with assured Cashback and incredible offers.
+          - generic [ref=e165]:
+            - link "Apply Now ->" [ref=e166] [cursor=pointer]:
+              - /url: loans-credit-cards/credit-cards/
+            - img "link" [ref=e167]
+        - img "brand" [ref=e169]
+      - generic [ref=e170]:
+        - generic [ref=e171]:
+          - img "logo" [ref=e172]
+          - generic [ref=e173]:
+            - text: Insurance ka
+            - generic [ref=e174]: Super Market
+          - generic [ref=e175]: A Smart, Simple & Transparent Platform to Explore & Purchase Insurance.
+          - link "Get It Now ->" [ref=e177] [cursor=pointer]:
+            - /url: https://paytminsurance.co.in/
+        - img "brand" [ref=e179]
+    - generic [ref=e182]:
+      - generic [ref=e183]:
+        - img "brandLogo" [ref=e184]
+        - generic [ref=e185]: Switch to Paytm Money. Pay Less, Trade More.
+        - generic [ref=e186]: Margin Trading Facility (MTF) at 7.99%* p.a.
+        - generic [ref=e187]: Get up to 4X Buying Power on 1200+ Stocks at Low Interest Rates with Margin Trading Facility by Paytm Money.
+        - link "Invest With MTF ->" [ref=e189] [cursor=pointer]:
+          - /url: https://www.paytmmoney.com/mtf?utm_source=Paytm&utm_medium=website_banner&utm_campaign=mtf_banner
+        - generic [ref=e191]:
+          - text: "Investment in securities market are subject to market risks, read all the related documents carefully before investing. The securities are quoted as an example and not as a recommendation. Margin Funding as subject to the provisions of SEBI Circular CIR/MRD/DP/54/2017 dated June 13, 2017, and the terms and conditions mentioned in rights and obligations statement issued by the Paytm Money Limited. For detailed disclaimer please visit:"
+          - link "https://www.paytmmoney.com" [ref=e192] [cursor=pointer]:
+            - /url: https://www.paytmmoney.com/
+      - img "brand" [ref=e194]
+    - generic [ref=e197]:
+      - generic [ref=e198]:
+        - img "brandLogo" [ref=e199]
+        - generic [ref=e200]: Payments that power your growth
+        - generic [ref=e201]: Accept every payment your business needs—from UPI and cards to EMI—with trusted solutions like Paytm QR, Soundbox and Paytm Card Machine. Whether you’re starting out or growing your business, becoming a Paytm for Business merchant takes just minutes.
+        - generic [ref=e202]:
+          - link "Download App ->" [ref=e203] [cursor=pointer]:
+            - /url: https://business.paytm.com/p4b-app-download
+          - link "Learn More ->" [ref=e205] [cursor=pointer]:
+            - /url: https://business.paytm.com/
+      - img "brand" [ref=e208]
+  - contentinfo [ref=e209]:
+    - generic [ref=e210]:
+      - generic [ref=e211]:
+        - generic [ref=e212]:
+          - generic [ref=e213] [cursor=pointer]:
+            - generic [ref=e214]: Investor Relations
+            - img "plus" [ref=e215]
+          - generic [ref=e217]:
+            - generic [ref=e218] [cursor=pointer]: Home
+            - generic [ref=e219] [cursor=pointer]: Financials
+            - generic [ref=e220] [cursor=pointer]: Filings & Press Releases
+            - generic [ref=e221] [cursor=pointer]: News & Events
+            - generic [ref=e222] [cursor=pointer]: Corporate Governance
+            - generic [ref=e223] [cursor=pointer]: Resources
+        - generic [ref=e224]:
+          - generic [ref=e225] [cursor=pointer]:
+            - generic [ref=e226]: More about Paytm
+            - img "plus"
+          - generic:
+            - generic [ref=e227]:
+              - heading "Paytm - India's Most Trusted Platform for BHIM UPI Payments, Money Transfers, Recharges, and other online payments" [level=1] [ref=e228]
+              - paragraph [ref=e229]: Paytm - India’s largest digital payment app makes it secure and seamless to pay using UPI, make bill payments, recharge mobiles, DTH, data card & Metro Card etc anywhere in India.
+              - heading "Pay Using Paytm UPI with Ease" [level=2] [ref=e230]
+              - paragraph [ref=e231]: Experience the epitome of convenience with Paytm's flawless UPI integration. Whether you're sending money to a friend, shopkeeper, or family, or making a purchase online, our user-friendly interface ensures a hassle-free experience. Enjoy swift and secure transactions with just a few taps, as we've streamlined the process to fit seamlessly into your busy lifestyle.
+              - paragraph [ref=e232]: Stay in the loop with instant notifications on your transactions. Receive alerts for every payment, ensuring you're always in control of your finances. Our commitment to transparency empowers you with real-time updates, giving you the confidence that each transaction is executed with precision.
+              - heading "Pay All Your Bills with Paytm Anytime, Anywhere" [level=2] [ref=e233]
+              - paragraph [ref=e234]: Your one-stop solution for effortlessly managing and paying all your bills online. We understand the complexities of modern life, and our mission is to simplify the way you handle your financial responsibilities. With our user-friendly platform, you can easily pay your electricity, landline, water, phone bills, and more in just a few clicks. No more juggling multiple accounts or standing in long queues—Paytm consolidates all your bill payments into a convenient digital hub. Embrace convenience with Paytm and enjoy the ease of managing your bills in the digital age.
+              - paragraph [ref=e235]:
+                - text: Effortlessly make mobile bill payments through our safe methods, processed through secured gateways for
+                - link "Airtel Recharge" [ref=e236] [cursor=pointer]:
+                  - /url: recharge/airtel-prepaid-mobile-online-recharge
+                - text: ","
+                - link "Jio Recharge" [ref=e237] [cursor=pointer]:
+                  - /url: recharge/jio-prepaid-mobile-online-recharge
+                - text: ","
+                - link "Vodafone Idea Recharge" [ref=e238] [cursor=pointer]:
+                  - /url: recharge/vodafone-idea-prepaid-mobile-online-recharge
+                - text: ","
+                - link "MTNL Recharge" [ref=e239] [cursor=pointer]:
+                  - /url: recharge/mtnl-prepaid-mobile-online-recharge
+                - text: ","
+                - link "BSNL Recharge" [ref=e240] [cursor=pointer]:
+                  - /url: recharge/bsnl-prepaid-mobile-online-recharge
+                - text: and more. You can also pay landline bills of Airtel, BSNL, Hathway, Asianet Broadband, Alliance Broadband, Tata Play Fibre.
+              - paragraph [ref=e241]:
+                - text: Recharge your DTH online with ease. From
+                - link "Tata Play recharge" [ref=e242] [cursor=pointer]:
+                  - /url: dth-recharge/tata-play-formerly-tata-sky
+                - text: ","
+                - link "Airtel DTH recharge" [ref=e243] [cursor=pointer]:
+                  - /url: dth-recharge/airtel-digital-tv
+                - text: ","
+                - link "Videocon D2H recharge" [ref=e244] [cursor=pointer]:
+                  - /url: dth-recharge/d2h
+                - text: ","
+                - link "Sun Direct recharge" [ref=e245] [cursor=pointer]:
+                  - /url: dth-recharge/sun-direct
+                - text: ", to"
+                - link "Dish TV recharge" [ref=e246] [cursor=pointer]:
+                  - /url: dth-recharge/dish-tv
+                - text: and more just on Paytm.
+              - paragraph [ref=e247]:
+                - text: Got a data card to recharge? We've got your back there too. Get your
+                - link "Airtel Data Card Recharge" [ref=e248] [cursor=pointer]:
+                  - /url: datacard-recharge/airtel
+                - text: ","
+                - link "Vodafone Idea Data Card Recharge" [ref=e249] [cursor=pointer]:
+                  - /url: datacard-recharge/vodafone-idea
+                - text: ","
+                - link "Jio Data Card Recharge" [ref=e250] [cursor=pointer]:
+                  - /url: datacard-recharge/jio
+                - text: ","
+                - link "BSNL Data Card Recharge" [ref=e251] [cursor=pointer]:
+                  - /url: datacard-recharge/bsnl
+                - text: and
+                - link "MTNL Data Card Recharge" [ref=e252] [cursor=pointer]:
+                  - /url: datacard-recharge/mtnl
+                - text: now on Paytm.
+              - paragraph [ref=e253]:
+                - strong [ref=e254]: Make electricity bill payment
+                - text: "? Pay your"
+                - link "electricity bills online" [ref=e255] [cursor=pointer]:
+                  - /url: electricity-bill-payment/
+                - text: on Paytm and avoid waiting in queues for hours. Whether you want to make
+                - link "Goa Electricity Bill Payment" [ref=e256] [cursor=pointer]:
+                  - /url: electricity-bill-payment/goa
+                - text: ","
+                - link "Bihar Electricity Bill Payment" [ref=e257] [cursor=pointer]:
+                  - /url: electricity-bill-payment/bihar
+                - text: ","
+                - link "Haryana Electricity Bill Payment" [ref=e258] [cursor=pointer]:
+                  - /url: electricity-bill-payment/haryana
+                - text: ","
+                - link "Maharashtra Electricity Bill Payment" [ref=e259] [cursor=pointer]:
+                  - /url: electricity-bill-payment/maharashtra
+                - text: ","
+                - link "Punjab Electricity Bill Payment" [ref=e260] [cursor=pointer]:
+                  - /url: electricity-bill-payment/punjab
+                - text: ", or"
+                - link "Telangana Electricity Bill Payment" [ref=e261] [cursor=pointer]:
+                  - /url: electricity-bill-payment/telangana
+                - text: ", we've got you covered."
+              - paragraph [ref=e262]:
+                - strong [ref=e263]: Make Gas, Water And Municipal Bill Payment
+                - text: "? Pay your gas, water and"
+                - link "municipal bills" [ref=e264] [cursor=pointer]:
+                  - /url: municipal-payments
+                - text: within seconds for
+                - link "Delhi Jal Board" [ref=e265] [cursor=pointer]:
+                  - /url: water-bill-payment/Delhi-Jal-Board-DJB
+                - text: ", Indore Municipal Corporation, Gwalior Municipal Corporation,"
+                - link "Bhopal Municipal Corporation" [ref=e266] [cursor=pointer]:
+                  - /url: municipal-payments/municipal-corporation-bhopal
+                - text: ","
+                - link "Bangalore Water Supply and Sewage Board" [ref=e267] [cursor=pointer]:
+                  - /url: water-bill-payment/bangalore-water-supply-and-sewerage-board-bwssb
+                - text: ", Surat Municipal Corporation, Pune Municipal Corporation,"
+                - link "Nagpur Municipal Corporation" [ref=e268] [cursor=pointer]:
+                  - /url: water-bill-payment/nagpur-municipal-corporation-orange-city-water-nagpur
+                - text: ","
+                - link "Uttrakhand Jal Sansthan" [ref=e269] [cursor=pointer]:
+                  - /url: water-bill-payment/uttarakhand-jal-sansthan
+                - text: ","
+                - link "Indraprastha Gas Limited" [ref=e270] [cursor=pointer]:
+                  - /url: gas-bill-payment/indraprastha-gas-limited
+                - text: ","
+                - link "Gujarat Gas Limited" [ref=e271] [cursor=pointer]:
+                  - /url: gas-bill-payment/gujarat-gas-limited
+                - text: ", Adani Gas Limited,"
+                - link "Aavantika Gas Limited" [ref=e272] [cursor=pointer]:
+                  - /url: gas-bill-payment/Aavantika-Gas-Ltd
+                - text: ","
+                - link "Vadodara Gas Limited" [ref=e273] [cursor=pointer]:
+                  - /url: gas-bill-payment/vadodara-gas-limited-vgl
+                - text: ","
+                - link "Maharashtra Natural Gas Ltd" [ref=e274] [cursor=pointer]:
+                  - /url: gas-bill-payment/maharashtra-natural-gas-limited-mngl
+                - text: and more.
+              - heading "Book Online Tickets - Flight Tickets, Train Tickets & Bus Tickets with Ease" [level=2] [ref=e275]
+              - paragraph [ref=e276]:
+                - text: Save money and time by booking your travel tickets on Paytm. You can find
+                - link "cheap flight tickets" [ref=e277] [cursor=pointer]:
+                  - /url: https://tickets.paytm.com/flights/
+                - text: ", train tickets, and bus tickets on Paytm. Compare the prices, get schedules, pick the best-suited seat, and experience easy ticket booking services online. You can also save money on your travel by applying promo codes on flights, buses & trains to get cashback in your Paytm UPI on your travel tickets."
+              - paragraph [ref=e278]:
+                - strong [ref=e279]: Flight Tickets
+                - text: "- Just enter your boarding and destination city to know all the flight ticket prices for both"
+                - link "domestic flights" [ref=e280] [cursor=pointer]:
+                  - /url: https://tickets.paytm.com/flights/domestic-flights
+                - text: and
+                - link "international flights" [ref=e281] [cursor=pointer]:
+                  - /url: https://tickets.paytm.com/international-flights/
+                - text: .
+              - paragraph [ref=e282]:
+                - strong [ref=e283]: Train Ticket Booking
+                - text: "-"
+                - link "Check PNR status" [ref=e284] [cursor=pointer]:
+                  - /url: https://tickets.paytm.com/trains/pnr-status
+                - text: ", find train schedule, and"
+                - link "get train seat availability" [ref=e285] [cursor=pointer]:
+                  - /url: https://tickets.paytm.com/trains/seat-availability
+                - text: for your online
+                - link "train ticket bookings" [ref=e286] [cursor=pointer]:
+                  - /url: https://tickets.paytm.com/trains/
+                - text: . Just enter your boarding and destination station or city to know all the train ticket prices. Make instant train reservations through Paytm and save money with cashback.
+              - paragraph [ref=e287]:
+                - text: Bus Tickets- Make fast online
+                - link "bus ticket booking" [ref=e288] [cursor=pointer]:
+                  - /url: https://tickets.paytm.com/bus/
+                - text: for both AC and non-AC buses, private and government buses on Paytm. Find all the buses and timings along with
+                - link "bus ticket offers" [ref=e289] [cursor=pointer]:
+                  - /url: https://tickets.paytm.com/bus/
+                - text: for your bus tickets.
+              - heading "Book Events, Movies, and Endless Entertainment with Paytm" [level=2] [ref=e290]
+              - paragraph [ref=e291]:
+                - text: Relive the moment and revive your daily routine with an amazing experience at an incredible amusement park. Find movie showtimes, and movie theaters to book your
+                - link "movie tickets online" [ref=e292] [cursor=pointer]:
+                  - /url: movies
+                - text: and get movie ticket offers.
+              - paragraph [ref=e293]: Enjoy the hottest buzz in the town, and do not miss out on the latest shows and events of your favorite artists, be it a music concert or booking a ticket to your favorite standup comedy show, you can do it all without hassle on Paytm. Our entertainment section enables you to book tickets online for Movies and Events in a matter of a few clicks and escape from your busy schedule.
+            - generic [ref=e294]:
+              - generic [ref=e295]:
+                - img "24X7 Help"
+                - generic [ref=e296]:
+                  - generic [ref=e297]: 24X7 Help
+                  - text: If we fall short of your expectations in any way, let us know.
+              - generic [ref=e298]:
+                - img "100% Assurance"
+                - generic [ref=e299]:
+                  - generic [ref=e300]: 100% Assurance
+                  - text: If you face any issue, your money is immediately refunded. Sit back shop on.
+              - generic [ref=e301]:
+                - img "Paytm Trust"
+                - generic [ref=e302]:
+                  - generic [ref=e303]: Paytm Trust
+                  - text: Your money is yours. All refunds come with no question asked guarantee.
+            - generic [ref=e304]:
+              - generic [ref=e305]:
+                - link "About Us" [ref=e306] [cursor=pointer]:
+                  - /url: about-us
+                - link "24x7 Help" [ref=e307] [cursor=pointer]:
+                  - /url: care
+                - link "Partner with us" [ref=e308] [cursor=pointer]:
+                  - /url: partner-with-us
+                - link "Grievance policy" [ref=e309] [cursor=pointer]:
+                  - /url: https://ir.paytm.com/policies-and-guidelines
+                - link "Blog" [ref=e310] [cursor=pointer]:
+                  - /url: blog
+                - link "Bug bounty" [ref=e311] [cursor=pointer]:
+                  - /url: https://bugbounty.paytm.com/
+                - link "Privacy" [ref=e312] [cursor=pointer]:
+                  - /url: company/terms-and-conditions?company=one97&tab=privacy
+                - link "Terms & Conditions" [ref=e313] [cursor=pointer]:
+                  - /url: company/terms-and-conditions
+              - generic [ref=e314]:
+                - link "Become a Seller & Earn" [ref=e315] [cursor=pointer]:
+                  - /url: https://seller.paytm.com/
+                - link "Paytm for Business" [ref=e316] [cursor=pointer]:
+                  - /url: https://business.paytm.com/
+            - generic [ref=e317]:
+              - generic [ref=e318]:
+                - text: Be Safe. Be Vigilant
+                - paragraph [ref=e319]: Please do not share your Paytm password, Credit/Debit card pin, other confidential information with anyone even if he/she claims to be from Paytm. We advise our customers to completely ignore such communications & report to us at cybercell@paytmbank.com
+              - generic [ref=e320]:
+                - text: Disclaimers
+                - paragraph [ref=e321]: Cashback is 'Paytm loyalty cashback' given by 'Pay with Paytm' payment platform. It can be used to pay for goods & services sold by merchants that accept 'Pay with Paytm'
+              - generic [ref=e322]:
+                - text: Bank Grade Security with
+                - generic [ref=e323]:
+                  - img "American Express"
+                  - img "Diners Club"
+                  - img "PCI"
+                  - img "VISA"
+                  - img "Rupay"
+                  - img "Master Card"
+        - generic [ref=e324]:
+          - generic [ref=e325] [cursor=pointer]:
+            - generic [ref=e326]: Company
+            - img "plus"
+          - generic:
+            - generic [ref=e327]:
+              - link "About Us" [ref=e328] [cursor=pointer]:
+                - /url: about-us
+              - link "CSR" [ref=e329] [cursor=pointer]:
+                - /url: https://ir.paytm.com/csr
+              - link "Blog" [ref=e330] [cursor=pointer]:
+                - /url: blog
+              - link "Contact Us" [ref=e331] [cursor=pointer]:
+                - /url: contact-us
+              - link "Terms & Conditions" [ref=e332] [cursor=pointer]:
+                - /url: company/terms-and-conditions
+              - generic [ref=e333] [cursor=pointer]: Sustainability
+            - generic [ref=e334]:
+              - link "UPI Payment App (Android)" [ref=e335] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=net.one97.paytm
+              - link "UPI Payment App (iOS)" [ref=e336] [cursor=pointer]:
+                - /url: https://itunes.apple.com/in/app/mobile-recharge-bill-payments/id473941634?mt=8
+              - link "FAQs" [ref=e337] [cursor=pointer]:
+                - /url: faqs
+        - link "Career" [ref=e339] [cursor=pointer]:
+          - /url: careers/
+        - generic [ref=e341]:
+          - generic [ref=e342] [cursor=pointer]:
+            - generic [ref=e343]: Recharge & pay bills
+            - img "plus"
+          - generic:
+            - generic [ref=e344]:
+              - generic [ref=e345] [cursor=pointer]: Mobile Recharge
+              - generic [ref=e346] [cursor=pointer]: Mobile Bill Payment
+              - generic [ref=e347] [cursor=pointer]: Datacard Recharge
+              - generic [ref=e348] [cursor=pointer]: Datacard Bill Payment
+              - generic [ref=e349] [cursor=pointer]: Dth Recharge
+              - generic [ref=e350] [cursor=pointer]: Electricity Bill Payment
+            - generic [ref=e351]:
+              - generic [ref=e352] [cursor=pointer]: Landline Bill Payment
+              - generic [ref=e353] [cursor=pointer]: Broadband Bill Payment
+              - generic [ref=e354] [cursor=pointer]: Gas Bill Payment
+              - generic [ref=e355] [cursor=pointer]: Water Bill Payment
+              - generic [ref=e356] [cursor=pointer]: Metro Card Recharge
+              - generic [ref=e357] [cursor=pointer]: Municipal Recharge
+            - generic [ref=e358]:
+              - generic [ref=e359] [cursor=pointer]: Toll Recharge
+              - generic [ref=e360] [cursor=pointer]: Credit Bill Payment
+              - generic [ref=e361] [cursor=pointer]: Cabletv Recharge
+              - generic [ref=e362] [cursor=pointer]: Devotion
+              - generic [ref=e363] [cursor=pointer]: Fastag Recharge
+              - link "Recharge & Bill Payments App (Android)" [ref=e364] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=net.one97.paytm
+            - link "Recharge & Bill Payments App (iOS)" [ref=e366] [cursor=pointer]:
+              - /url: https://itunes.apple.com/in/app/mobile-recharge-bill-payments/id473941634?mt=8
+        - generic [ref=e367]:
+          - generic [ref=e368] [cursor=pointer]:
+            - generic [ref=e369]: Pay Loan EMI, Insurance Premiums & Education Fee
+            - img "plus"
+          - generic [ref=e370]:
+            - generic [ref=e371] [cursor=pointer]: Pay Loan EMI
+            - generic [ref=e372] [cursor=pointer]: Pay Insurance Premium
+        - generic [ref=e373]:
+          - generic [ref=e374] [cursor=pointer]:
+            - generic [ref=e375]: Book Travel & Entertainment
+            - img "plus"
+          - generic:
+            - generic [ref=e376]:
+              - generic [ref=e377] [cursor=pointer]: Movie Ticket Booking
+              - generic [ref=e378] [cursor=pointer]: Bus Ticket Booking
+              - generic [ref=e379] [cursor=pointer]: Flight Tickets Booking
+              - generic [ref=e380] [cursor=pointer]: Train Ticket Booking
+              - generic [ref=e381] [cursor=pointer]: Upcoming Movies
+              - link "Trains Sitemap" [ref=e382] [cursor=pointer]:
+                - /url: https://paytmtravel.com/trains/trains-sitemap
+            - generic [ref=e383]:
+              - link "Bus Sitemap" [ref=e384] [cursor=pointer]:
+                - /url: https://paytmtravel.com/bus/bus-sitemap
+              - link "Paytm Checkin Flight Ticket Booking App (Android)" [ref=e385] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=net.one97.travel&hl=en_IN
+              - link "Paytm Checkin Flight Ticket Booking App (iOS)" [ref=e386] [cursor=pointer]:
+                - /url: https://apps.apple.com/mg/app/paytm-checkin/id6670743429
+              - link "Paytm Checkin Bus Ticket Booking App (Android)" [ref=e387] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=net.one97.travel&hl=en_IN
+              - link "Paytm Checkin Bus Ticket Booking App (iOS)" [ref=e388] [cursor=pointer]:
+                - /url: https://apps.apple.com/mg/app/paytm-checkin/id6670743429
+              - link "Paytm Checkin Train Ticket Booking App (Android)" [ref=e389] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=net.one97.travel&hl=en_IN
+            - generic [ref=e390]:
+              - link "Paytm Checkin Train Ticket Booking App (iOS)" [ref=e391] [cursor=pointer]:
+                - /url: https://apps.apple.com/mg/app/paytm-checkin/id6670743429
+              - link "Travel Blog" [ref=e392] [cursor=pointer]:
+                - /url: https://paytmtravel.com/blog/
+        - generic [ref=e393]:
+          - generic [ref=e394] [cursor=pointer]:
+            - generic [ref=e395]: Investments & Miscellaneous
+            - img "plus"
+          - generic:
+            - generic [ref=e396]:
+              - generic [ref=e397] [cursor=pointer]: Mutual Fund Investments
+              - link "Fee Payment" [ref=e398] [cursor=pointer]:
+                - /url: education
+              - link "Google Play Recharge" [ref=e399] [cursor=pointer]:
+                - /url: google-play-gift-card-recharge
+              - link "Train Tickets" [ref=e400] [cursor=pointer]:
+                - /url: https://paytmtravel.com/trains/
+              - link "Paytm Service Agent" [ref=e401] [cursor=pointer]:
+                - /url: psa
+              - link "Paytm Careers" [ref=e402] [cursor=pointer]:
+                - /url: careers/
+            - generic [ref=e403]:
+              - link "Free Credit Score" [ref=e404] [cursor=pointer]:
+                - /url: credit-score
+              - link "Investments App (Android)" [ref=e405] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=net.one97.paytm
+              - link "Investments App (iOS)" [ref=e406] [cursor=pointer]:
+                - /url: https://itunes.apple.com/in/app/mobile-recharge-bill-payments/id473941634?mt=8
+              - link "Apply for Field Sales Executive Job" [ref=e407] [cursor=pointer]:
+                - /url: fse/
+              - link "Become a Paytm Ambassador" [ref=e408] [cursor=pointer]:
+                - /url: https://ambassador.paytm.com/
+        - generic [ref=e409]:
+          - generic [ref=e410] [cursor=pointer]:
+            - generic [ref=e411]: Loans and Credit Cards
+            - img "plus"
+          - generic [ref=e412]:
+            - link "Postpaid" [ref=e413] [cursor=pointer]:
+              - /url: loans-credit-cards/paytm-postpaid/
+            - generic [ref=e414] [cursor=pointer]: Credit Cards
+            - link "Personal Loan" [ref=e415] [cursor=pointer]:
+              - /url: loans-credit-cards/personal-loan/
+            - link "Credit Report" [ref=e416] [cursor=pointer]:
+              - /url: https://credit-score.lending.paytm.com/
+            - link "Loan & Credit Cards App (Android)" [ref=e417] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=net.one97.paytm
+            - link "Loan & Credit Cards App (iOS)" [ref=e418] [cursor=pointer]:
+              - /url: https://itunes.apple.com/in/app/mobile-recharge-bill-payments/id473941634?mt=8
+        - generic [ref=e419]:
+          - generic [ref=e420] [cursor=pointer]:
+            - generic [ref=e421]: Financial Tools & Calculators
+            - img "plus"
+          - generic:
+            - generic [ref=e422]:
+              - link "EMI Calculator" [ref=e423] [cursor=pointer]:
+                - /url: tools/emi-calculator/
+              - link "Personal Loan EMI Calculator" [ref=e424] [cursor=pointer]:
+                - /url: tools/personal-loan-emi-calculator/
+              - link "Home Loan EMI Calculator" [ref=e425] [cursor=pointer]:
+                - /url: tools/home-loan-emi-calculator/
+              - link "Car Loan EMI Calculator" [ref=e426] [cursor=pointer]:
+                - /url: tools/car-loan-emi-calculator/
+              - link "IFSC Code Finder" [ref=e427] [cursor=pointer]:
+                - /url: tools/ifsc-code/
+              - link "Financial Tools & Calculators" [ref=e428] [cursor=pointer]:
+                - /url: tools/
+            - generic [ref=e429]:
+              - link "Currency Converter" [ref=e430] [cursor=pointer]:
+                - /url: tools/currency-converter/
+              - link "List of Currencies" [ref=e431] [cursor=pointer]:
+                - /url: tools/currency-converter/currency/
+              - link "Currency Converter Sitemap" [ref=e432] [cursor=pointer]:
+                - /url: tools/currency-converter-sitemap/
+              - link "IFSC Code Sitemap" [ref=e433] [cursor=pointer]:
+                - /url: tools/ifsc-code-sitemap/
+              - link "Gold Rates" [ref=e434] [cursor=pointer]:
+                - /url: tools/gold-rates/gold-rates-india/
+              - link "Gold Rates Sitemap" [ref=e435] [cursor=pointer]:
+                - /url: tools/gold-rates/sitemap/
+            - generic [ref=e436]:
+              - link "Income Tax Calculator" [ref=e437] [cursor=pointer]:
+                - /url: tools/income-tax-calculator/
+              - link "HRA Calculator" [ref=e438] [cursor=pointer]:
+                - /url: tools/hra-calculator/
+              - link "PPF Calculator" [ref=e439] [cursor=pointer]:
+                - /url: tools/ppf-calculator/
+              - link "Gratuity Calculator" [ref=e440] [cursor=pointer]:
+                - /url: tools/gratuity-calculator/
+              - link "NPS Calculator" [ref=e441] [cursor=pointer]:
+                - /url: tools/nps-calculator/
+              - link "Sukanya Samriddhi Yojana Calculator" [ref=e442] [cursor=pointer]:
+                - /url: tools/sukanya-samriddhi-yojana-calculator/
+            - generic [ref=e443]:
+              - link "EPF Calculator" [ref=e444] [cursor=pointer]:
+                - /url: tools/epf-calculator/
+              - link "APY Calculator" [ref=e445] [cursor=pointer]:
+                - /url: tools/apy-calculator/
+              - link "Retirement Calculator" [ref=e446] [cursor=pointer]:
+                - /url: tools/retirement-calculator/
+              - link "SIP Calculator" [ref=e447] [cursor=pointer]:
+                - /url: tools/sip-calculator/
+              - link "Mutual Fund Calculator" [ref=e448] [cursor=pointer]:
+                - /url: tools/mutual-fund-calculator/
+              - link "Lumpsum Calculator" [ref=e449] [cursor=pointer]:
+                - /url: tools/lumpsum-calculator/
+            - generic [ref=e450]:
+              - link "SWP Calculator" [ref=e451] [cursor=pointer]:
+                - /url: tools/swp-calculator/
+              - link "FD Calculator" [ref=e452] [cursor=pointer]:
+                - /url: tools/fd-calculator/
+              - link "RD Calculator" [ref=e453] [cursor=pointer]:
+                - /url: tools/rd-calculator/
+              - link "GST Calculator" [ref=e454] [cursor=pointer]:
+                - /url: tools/gst-calculator/
+              - link "Compound Interest Calculator" [ref=e455] [cursor=pointer]:
+                - /url: tools/compound-interest-calculator/
+              - link "Simple Interest Calculator" [ref=e456] [cursor=pointer]:
+                - /url: tools/simple-intrest-calculator/
+            - generic [ref=e457]:
+              - link "Educational Loan EMI Calculator" [ref=e458] [cursor=pointer]:
+                - /url: tools/education-loan-emi-calculator/
+              - link "Finance App (Android)" [ref=e459] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=net.one97.paytm
+              - link "Finance App (iOS)" [ref=e460] [cursor=pointer]:
+                - /url: https://itunes.apple.com/in/app/mobile-recharge-bill-payments/id473941634?mt=8
+        - generic [ref=e461]:
+          - generic [ref=e462] [cursor=pointer]:
+            - generic [ref=e463]: Paytm for Business
+            - img "plus"
+          - generic:
+            - generic [ref=e464]:
+              - link "Become a Merchant" [ref=e465] [cursor=pointer]:
+                - /url: https://business.paytm.com/p4b-app-download
+              - link "All-in-One QR" [ref=e466] [cursor=pointer]:
+                - /url: https://business.paytm.com/retail
+              - link "Dynamic QR" [ref=e467] [cursor=pointer]:
+                - /url: https://business.paytm.com/dynamic-qr
+              - link "Paytm Soundbox" [ref=e468] [cursor=pointer]:
+                - /url: https://business.paytm.com/soundbox
+              - link "Paytm Card Machine" [ref=e469] [cursor=pointer]:
+                - /url: https://business.paytm.com/pos-card-machine
+              - link "International Payment Solution" [ref=e470] [cursor=pointer]:
+                - /url: https://business.paytm.com/accept-international-payments
+            - generic [ref=e471]:
+              - link "POS Billing Software" [ref=e472] [cursor=pointer]:
+                - /url: https://business.paytm.com/pos-billing-software
+              - link "Payment Gateway" [ref=e473] [cursor=pointer]:
+                - /url: https://www.paytmpayments.com/payment-gateway
+              - link "Business App" [ref=e474] [cursor=pointer]:
+                - /url: https://business.paytm.com/p4b-app-download
+              - link "Contact Us" [ref=e475] [cursor=pointer]:
+                - /url: https://business.paytm.com/support
+      - generic [ref=e477]:
+        - generic [ref=e478]: © 2026 Paytm
+        - generic [ref=e479]:
+          - text: Follow Us
+          - link [ref=e480] [cursor=pointer]:
+            - /url: https://www.facebook.com/Paytm/
+            - img "Facebook" [ref=e481]
+          - link [ref=e482] [cursor=pointer]:
+            - /url: https://twitter.com/paytm
+            - img "Twitter" [ref=e483]
+          - link [ref=e484] [cursor=pointer]:
+            - /url: https://youtube.com/c/paytm
+            - img "Youtube" [ref=e485]
+          - link [ref=e486] [cursor=pointer]:
+            - /url: https://in.linkedin.com/company/paytm
+            - img "LinkedIn" [ref=e487]
+          - link [ref=e488] [cursor=pointer]:
+            - /url: https://www.instagram.com/paytm/
+            - img "Instagram" [ref=e489]
+```

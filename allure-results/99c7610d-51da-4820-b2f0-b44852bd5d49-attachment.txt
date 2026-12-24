@@ -1,0 +1,1 @@
+total num of rows:locator('//table/tbody/tr/td')
