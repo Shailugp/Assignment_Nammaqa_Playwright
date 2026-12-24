@@ -1,6 +1,5 @@
        const {test, expect} = require('@playwright/test');
        require ('dotenv/config');
-     const userData = require('../testdata/userData.json');
 
        test("launch amazon and handle text field", async ({page}) => 
        {
