@@ -1,6 +1,6 @@
 const {test, expect} = require('@playwright/test');
 import 'dotenv/config'
-const userData = require('../testData/UserData');
+const userData = require('../testData/userData');
 const LoginPage = require('../POM/LoginPage.js');
 const PLP = require('../POM/PLP.js');
 const CheckOut = require('../POM/CheckOut.js');
