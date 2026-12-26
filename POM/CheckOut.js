@@ -11,11 +11,11 @@ class CheckOut {
 
     }
 
-    async checkOutPage(firstName, lastName, Pincode) {
+    async checkOutPage(FirstName, LastName, pincode) {
         await this.CheckOut.click();
-        await this.fstName.fill(firstName);
-        await this.lstName.fill(lastName);
-        await this.pinCode.fill(Pincode);
+        await this.fstName.fill(FirstName);
+        await this.lstName.fill(LastName);
+        await this.pinCode.fill(pincode);
         await this.continue.click();
         await this.complete.click();
 

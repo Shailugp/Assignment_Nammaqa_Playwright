@@ -1,14 +1,16 @@
 const {test, expect} = require('@playwright/test');
+import 'dotenv/config'
+const userData = require('../testData/UserData');
 const LoginPage = require('../POM/LoginPage.js');
 const PLP = require('../POM/PLP.js');
 const CheckOut = require('../POM/CheckOut.js');
 test("E2E flow of Sauce labs", async ({page}) => 
 {
-    const  username = "standard_user";
-    const password = "secret_sauce";
-    const firstName = "Shailashree";
-    const lastName = "GP";
-    const Pincode = "560029";
+    const  username = process.env.AppuserName;
+    const password = process.env.AppPassword;
+    const FirstName = userData.firstName;
+    const LastName = userData.lastName;
+    const pincode = userData.Pincode;
     
 //await page.goto("https://www.saucedemo.com");
 //await page.locator("//input[@id='user-name']").fill("standard_user");
@@ -37,7 +39,7 @@ await page.locator("//input[@id='continue']").click();
 await page.locator("//button[@id='finish']").click();*/
 
 const checkout = new CheckOut(page);
-await checkout.checkOutPage(firstName, lastName, Pincode);
+await checkout.checkOutPage(FirstName, LastName, pincode);
 await expect(page.locator(".checkout_complete_container")).toContainText("Thank you for your order!");
 
 });
